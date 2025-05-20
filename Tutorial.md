@@ -1,8 +1,8 @@
-## Welcome to the SEKAI Stories wiki!
+# SEKAI Stories Wiki
 
 This wiki will cover on how to use the application.
 
-### Contents
+## Contents
 1.
 2.
 3.
