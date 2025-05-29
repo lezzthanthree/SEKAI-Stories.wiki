@@ -1,6 +1,6 @@
 # Tutorial
 ## The Sidebar Buttons
-You can navigate the sidebar by clicking these buttons.
+You can navigate the menu by clicking these buttons.
 
 ![image](https://github.com/user-attachments/assets/b35974da-c8f0-4c4f-a7c6-bf0c8d9c4224)
 
